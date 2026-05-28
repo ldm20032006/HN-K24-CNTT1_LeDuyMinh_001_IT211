@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="re.edu.hackathon.HackathonApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-05-28T06:26:55.567Z" hostname="WINDOWS-PC" time="4.453">
+  <properties/>
+  <testcase name="contextLoads()" classname="re.edu.hackathon.HackathonApplicationTests" time="0.331"/>
+  <system-out><![CDATA[13:26:55.739 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [re.edu.hackathon.HackathonApplicationTests]: HackathonApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:26:55.832 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration re.edu.hackathon.HackathonApplication for test class re.edu.hackathon.HackathonApplicationTests
+13:26:55.921 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [re.edu.hackathon.HackathonApplicationTests]: HackathonApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+13:26:55.922 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration re.edu.hackathon.HackathonApplication for test class re.edu.hackathon.HackathonApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.0.6)
+
+2026-05-28T13:26:56.250+07:00  INFO 33680 --- [    Test worker] r.e.hackathon.HackathonApplicationTests  : Starting HackathonApplicationTests using Java 17.0.14 with PID 33680 (started by Windows in C:\Users\Windows\Downloads\IT211\Session13Demo\IT211-JavaWebService)
+2026-05-28T13:26:56.251+07:00  INFO 33680 --- [    Test worker] r.e.hackathon.HackathonApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2026-05-28T13:26:56.830+07:00  INFO 33680 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-28T13:26:56.884+07:00  INFO 33680 --- [    Test worker] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 45 ms. Found 1 JPA repository interface.
+2026-05-28T13:26:57.272+07:00  INFO 33680 --- [    Test worker] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-28T13:26:57.332+07:00  INFO 33680 --- [    Test worker] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-28T13:26:57.809+07:00  INFO 33680 --- [    Test worker] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-28T13:26:57.839+07:00  INFO 33680 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-28T13:26:57.998+07:00  INFO 33680 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-05-28T13:26:58.000+07:00  INFO 33680 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-28T13:26:58.021+07:00  WARN 33680 --- [    Test worker] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-28T13:26:58.042+07:00  INFO 33680 --- [    Test worker] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:testdb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: testdb/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-28T13:26:58.802+07:00  INFO 33680 --- [    Test worker] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-28T13:26:58.835+07:00  INFO 33680 --- [    Test worker] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-28T13:26:58.919+07:00  INFO 33680 --- [    Test worker] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-28T13:26:59.224+07:00  WARN 33680 --- [    Test worker] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-28T13:26:59.677+07:00  INFO 33680 --- [    Test worker] r.e.hackathon.HackathonApplicationTests  : Started HackathonApplicationTests in 3.684 seconds (process running for 5.021)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
